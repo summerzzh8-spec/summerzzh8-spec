@@ -44,15 +44,6 @@ An unofficial modified version of Mineradio with added Kugou Music search suppor
 
 [Repository](https://github.com/summerzzh8-spec/Mineradio-kugou-mod) · [Latest Release](https://github.com/summerzzh8-spec/Mineradio-kugou-mod/releases/latest)
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=summerzzh8-spec&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=summerzzh8-spec&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-
-</div>
-
 ## Current Focus
 
 ```text
@@ -67,4 +58,3 @@ Content       -> sharing projects and learning notes
 > Stay hungry, stay foolish.
 
 有好玩的项目，欢迎一起交流。
-
