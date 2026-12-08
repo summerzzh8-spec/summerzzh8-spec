@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="136" viewBox="0 0 860 136" role="img" aria-label="Featured Project: Mineradio-kugou-mod (Light)">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="858.5" height="134.5" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Top Metadata Row -->
+  <circle cx="32" cy="29" r="3" fill="#0891b2"/>
+  <text x="43" y="33" class="mono" font-size="10.5" fill="#64748b" letter-spacing="1.1">FEATURED REPOSITORY</text>
+  <text x="828" y="33" text-anchor="end" class="mono" font-size="10.5" fill="#94a3b8">GPL-3.0</text>
+
+  <!-- Title & Description -->
+  <text x="28" y="63" class="sans" font-size="20" font-weight="650" fill="#0f172a" letter-spacing="-0.3">Mineradio-kugou-mod</text>
+  <text x="28" y="86" class="sans" font-size="13.5" fill="#475569">
+    Electron music player fork adding Kugou song &amp; playlist search, queue loading, and playback UI adjustments.
+  </text>
+
+  <!-- Minimal Monochrome Tags -->
+  <g transform="translate(28, 102)">
+    <rect x="0" y="0" width="76" height="21" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="38" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">Electron</text>
+
+    <rect x="84" y="0" width="86" height="21" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="127" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">JavaScript</text>
+
+    <rect x="178" y="0" width="102" height="21" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="229" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">Kugou Search</text>
+
+    <rect x="288" y="0" width="128" height="21" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="352" y="14" text-anchor="middle" class="mono" font-size="10.5" fill="#334155">Playback &amp; Lyrics</text>
+  </g>
+
+  <text x="828" y="116" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#0891b2">Repository -&gt;</text>
+</svg>
