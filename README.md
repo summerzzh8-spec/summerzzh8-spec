@@ -14,7 +14,7 @@ Building software that connects cleanly with the physical world — from VEX Rob
 | :--- | :--- | :--- |
 | **Robotics & Control** | Mechanisms, autonomous routines, hardware–software integration | `C++` `VEX Robotics` |
 | **Systems & CS** | Core fundamentals, clean project structure, problem solving | `C++` `Git` |
-| **Desktop & UI** | Music players, visual stage experiments, lightweight web apps | `Electron` `JavaScript` `HTML / CSS` |
+| **Desktop & UI** | Music players, visual stage experiments, lightweight web apps | `Electron` `JS` `HTML5` |
 | **Media** | Tech videos, engineering logs, and build notes | `YouTube` |
 
 ### Selected Work
