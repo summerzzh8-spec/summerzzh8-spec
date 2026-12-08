@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="235" viewBox="0 0 420 235" role="img" aria-label="Current Focus Telemetry Card">
+  <defs>
+    <linearGradient id="focusBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1c"/>
+      <stop offset="100%" stop-color="#0e1729"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="barSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      @keyframes pulseLive {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      .live-dot { animation: pulseLive 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="418" height="233" rx="14" fill="url(#focusBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <!-- Top Header -->
+  <path d="M 1 15 Q 1 1 15 1 L 405 1 Q 419 1 419 15 L 419 36 L 1 36 Z" fill="#111c30"/>
+  <line x1="1" y1="36" x2="419" y2="36" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="4" fill="#22d3ee" class="live-dot"/>
+  <text x="34" y="22.5" class="mono" font-size="11.5" font-weight="600" fill="#cbd5e1" letter-spacing="0.6">ACTIVE TELEMETRY // FOCUS</text>
+
+  <!-- Row 1: Robotics -->
+  <g transform="translate(22, 54)">
+    <text x="0" y="13" class="sans" font-size="13" font-weight="700" fill="#f8fafc">VEX Robotics</text>
+    <text x="376" y="13" text-anchor="end" class="mono" font-size="11" fill="#67e8f9">Mechanisms &amp; Control</text>
+    <rect x="0" y="22" width="376" height="7" rx="3.5" fill="#172338"/>
+    <rect x="0" y="22" width="335" height="7" rx="3.5" fill="url(#barCyan)"/>
+  </g>
+
+  <!-- Row 2: C++ Core -->
+  <g transform="translate(22, 98)">
+    <text x="0" y="13" class="sans" font-size="13" font-weight="700" fill="#f8fafc">C++ &amp; Systems</text>
+    <text x="376" y="13" text-anchor="end" class="mono" font-size="11" fill="#7dd3fc">Architecture &amp; Logic</text>
+    <rect x="0" y="22" width="376" height="7" rx="3.5" fill="#172338"/>
+    <rect x="0" y="22" width="312" height="7" rx="3.5" fill="url(#barSky)"/>
+  </g>
+
+  <!-- Row 3: Creative Apps -->
+  <g transform="translate(22, 142)">
+    <text x="0" y="13" class="sans" font-size="13" font-weight="700" fill="#f8fafc">Creative Apps</text>
+    <text x="376" y="13" text-anchor="end" class="mono" font-size="11" fill="#a5b4fc">Music Tools &amp; Visual UI</text>
+    <rect x="0" y="22" width="376" height="7" rx="3.5" fill="#172338"/>
+    <rect x="0" y="22" width="290" height="7" rx="3.5" fill="url(#barIndigo)"/>
+  </g>
+
+  <!-- Row 4: Tech Content -->
+  <g transform="translate(22, 186)">
+    <text x="0" y="13" class="sans" font-size="13" font-weight="700" fill="#f8fafc">Tech Content</text>
+    <text x="376" y="13" text-anchor="end" class="mono" font-size="11" fill="#67e8f9">Videos &amp; Build Notes</text>
+    <rect x="0" y="22" width="376" height="7" rx="3.5" fill="#172338"/>
+    <rect x="0" y="22" width="268" height="7" rx="3.5" fill="url(#barCyan)"/>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="215" viewBox="0 0 860 215" role="img" aria-label="Featured Project: Mineradio Kugou Mod">
+  <defs>
+    <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="65%" stop-color="#0d182b"/>
+      <stop offset="100%" stop-color="#111d38"/>
+    </linearGradient>
+    <linearGradient id="accentStrip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="projBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.5"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+      @keyframes vinylSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .disc-spin { transform-origin: 735px 92px; animation: vinylSpin 14s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="213" rx="16" fill="url(#projBg)" stroke="url(#projBorder)" stroke-width="1.5"/>
+  <!-- Left Accent Bar -->
+  <rect x="16" y="22" width="4" height="171" rx="2" fill="url(#accentStrip)"/>
+
+  <!-- Badge Pill -->
+  <g transform="translate(36, 24)">
+    <rect x="0" y="0" width="236" height="22" rx="11" fill="#0f2338" stroke="#22d3ee" stroke-width="0.9" stroke-opacity="0.45"/>
+    <text x="118" y="14.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#67e8f9" letter-spacing="0.7">FEATURED PROJECT · ELECTRON MOD</text>
+  </g>
+
+  <!-- Project Title & Description -->
+  <text x="36" y="74" class="sans" font-size="26" font-weight="800" fill="#f8fafc">Mineradio Kugou Mod</text>
+  <text x="36" y="99" class="sans" font-size="13.5" fill="#94a3b8">
+    An immersive Electron music player fork integrating Kugou Music search, playlists &amp; stage playback.
+  </text>
+
+  <!-- 2x2 Feature Highlights -->
+  <g transform="translate(36, 120)">
+    <rect x="0" y="0" width="265" height="28" rx="7" fill="#0d172a" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="15" cy="14" r="3.5" fill="#22d3ee"/>
+    <text x="27" y="18" class="sans" font-size="12" fill="#cbd5e1">Kugou song &amp; playlist search</text>
+
+    <rect x="279" y="0" width="265" height="28" rx="7" fill="#0d172a" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="294" cy="14" r="3.5" fill="#38bdf8"/>
+    <text x="306" y="18" class="sans" font-size="12" fill="#cbd5e1">QQ Music / Kugou result display</text>
+
+    <rect x="0" y="37" width="265" height="28" rx="7" fill="#0d172a" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="15" cy="51" r="3.5" fill="#818cf8"/>
+    <text x="27" y="55" class="sans" font-size="12" fill="#cbd5e1">Queue loading, lyrics &amp; playback</text>
+
+    <rect x="279" y="37" width="265" height="28" rx="7" fill="#0d172a" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="294" cy="51" r="3.5" fill="#22d3ee"/>
+    <text x="306" y="55" class="sans" font-size="12" fill="#cbd5e1">Multi-platform search &amp; login UI</text>
+  </g>
+
+  <!-- Right Side Music Disc Visual & CTA -->
+  <g>
+    <circle cx="735" cy="92" r="50" fill="#080e1a" stroke="#1e293b" stroke-width="1.5"/>
+    <g class="disc-spin">
+      <circle cx="735" cy="92" r="41" fill="none" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="18 10" stroke-opacity="0.5"/>
+      <circle cx="735" cy="92" r="29" fill="none" stroke="#818cf8" stroke-width="1.2" stroke-dasharray="12 14" stroke-opacity="0.6"/>
+      <circle cx="735" cy="51" r="2.5" fill="#22d3ee"/>
+    </g>
+    <circle cx="735" cy="92" r="14" fill="#11223a" stroke="#22d3ee" stroke-width="1.5"/>
+    <circle cx="735" cy="92" r="4" fill="#67e8f9"/>
+
+    <!-- CTA Button -->
+    <rect x="652" y="159" width="166" height="30" rx="8" fill="#0e293d" stroke="#22d3ee" stroke-width="1" stroke-opacity="0.7"/>
+    <text x="735" y="178.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#67e8f9">Explore Repo  -&gt;</text>
+  </g>
+</svg>

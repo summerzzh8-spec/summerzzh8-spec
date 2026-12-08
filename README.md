@@ -1,60 +1,84 @@
 <div align="center">
 
-# Hi, I'm Cyano
+<img src="./assets/hero.svg" width="100%" alt="Cyano — Hardware × Software × Visual UI" />
 
-Computer Science learner · C++ enthusiast · VEX Robotics builder · Hardware-Software explorer
+<br/>
 
-[![Profile views](https://komarev.com/ghpvc/?username=summerzzh8-spec&style=flat-square&color=1f6feb)](https://github.com/summerzzh8-spec)
-[![GitHub followers](https://img.shields.io/github/followers/summerzzh8-spec?style=flat-square&label=Followers)](https://github.com/summerzzh8-spec?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/summerzzh8-spec?style=flat-square&label=Stars)](https://github.com/summerzzh8-spec?tab=repositories)
+<a href="https://github.com/summerzzh8-spec">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=680&lines=Navigating+the+universe+of+Computer+Science;Building+C%2B%2B+%26+VEX+Robotics+control+systems;Bridging+hardware%2C+software%2C+and+visual+UI;Making+tech+videos+%E2%80%94+let%27s+build+something+cool" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://github.com/summerzzh8-spec">
+    <img src="https://komarev.com/ghpvc/?username=summerzzh8-spec&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" alt="Profile views" />
+  </a>
+  <a href="https://github.com/summerzzh8-spec?tab=followers">
+    <img src="https://img.shields.io/github/followers/summerzzh8-spec?style=for-the-badge&color=0284c7&labelColor=0f172a&label=Followers" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/summerzzh8-spec?tab=repositories">
+    <img src="https://img.shields.io/github/stars/summerzzh8-spec?style=for-the-badge&color=06b6d4&labelColor=0f172a&label=Stars" alt="GitHub stars" />
+  </a>
+</p>
 
 </div>
 
-## About Me
+---
 
-I enjoy building things that connect software with the physical world.
+### `01` · Identity & Active Telemetry
 
-- Learning Computer Science and modern programming fundamentals.
-- Working with C++, robotics, embedded ideas, and hardware-software integration.
-- Exploring creative tools, music apps, UI experiments, and automation.
-- Making tech content and documenting interesting projects along the way.
-
-## Tech Stack
-
-<p>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/VEX%20Robotics-E31B23?style=for-the-badge&logo=robotframework&logoColor=white" alt="VEX Robotics" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+<p align="center">
+  <img src="./assets/about-card.svg" width="49%" alt="About Cyano" />
+  <img src="./assets/focus-card.svg" width="49%" alt="Current Focus" />
 </p>
 
-## Featured Project
+> I enjoy building things that connect **software** with the **physical world** — from VEX Robotics mechanisms and C++ control logic to Electron music tools, UI experiments, and tech videos.
 
-### Mineradio Kugou Mod
+---
 
-An unofficial modified version of Mineradio with added Kugou Music search support.
+### `02` · Tech Stack & Toolbox
 
-- Kugou song search
-- Kugou playlist search
-- QQ Music / Kugou playlist search display
-- Playlist loading and playback integration
-- Frontend search and account UI adjustments
+<div align="center">
 
-[Repository](https://github.com/summerzzh8-spec/Mineradio-kugou-mod) · [Latest Release](https://github.com/summerzzh8-spec/Mineradio-kugou-mod/releases/latest)
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,html,css,js,nodejs,electron,vscode,git,github&theme=dark" alt="Tech Stack Icons" />
+</p>
 
-## Current Focus
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-0f172a?style=for-the-badge&logo=cplusplus&logoColor=22d3ee" alt="C++" />
+  <img src="https://img.shields.io/badge/VEX%20Robotics-0f172a?style=for-the-badge&logo=robotframework&logoColor=f43f5e" alt="VEX Robotics" />
+  <img src="https://img.shields.io/badge/Electron-0f172a?style=for-the-badge&logo=electron&logoColor=67e8f9" alt="Electron" />
+  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=facc15" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-0f172a?style=for-the-badge&logo=html5&logoColor=fb923c" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Tech%20Videos-0f172a?style=for-the-badge&logo=youtube&logoColor=ef4444" alt="YouTube" />
+</p>
 
-```text
-Robotics      -> mechanisms, control logic, competition ideas
-C++           -> fundamentals, problem solving, project structure
-Creative apps -> music tools, visual UI, desktop experiments
-Content       -> sharing projects and learning notes
-```
+</div>
 
-## Motto
+---
 
-> Stay hungry, stay foolish.
+### `03` · Featured Project
 
-有好玩的项目，欢迎一起交流。
+<div align="center">
+
+<a href="https://github.com/summerzzh8-spec/Mineradio-kugou-mod">
+  <img src="./assets/featured-mineradio.svg" width="100%" alt="Mineradio Kugou Mod" />
+</a>
+
+<p>
+  <a href="https://github.com/summerzzh8-spec/Mineradio-kugou-mod">
+    <img src="https://img.shields.io/badge/Repository-Mineradio--kugou--mod-0891b2?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
+  </a>
+  <a href="https://github.com/summerzzh8-spec/Mineradio-kugou-mod/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Latest%20Release-0f172a?style=for-the-badge&logo=electron&logoColor=22d3ee" alt="Latest Release" />
+  </a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/footer.svg" width="100%" alt="Stay hungry, stay foolish." />
+
+</div>
