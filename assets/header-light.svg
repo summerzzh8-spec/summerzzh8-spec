@@ -18,6 +18,8 @@
     <clipPath id="clipLight">
       <rect x="0.75" y="0.75" width="858.5" height="154.5" rx="12"/>
     </clipPath>
+    <!-- Tilted Elliptical Keplerian Orbit Path -->
+    <path id="keplerPathLight" d="M -56,0 A 56,22 0 1,0 56,0 A 56,22 0 1,0 -56,0"/>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
       .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
@@ -28,14 +30,51 @@
     <rect x="0" y="0" width="860" height="156" fill="url(#bgLight)"/>
     <rect x="0" y="0" width="860" height="156" fill="url(#dotsLight)" mask="url(#dotsMaskLight)"/>
 
-    <!-- Subtle Architectural CAD / Kinematic Geometry -->
-    <g transform="translate(756, 78)">
-      <line x1="-58" y1="0" x2="58" y2="0" stroke="#e2e8f0" stroke-width="1"/>
-      <line x1="0" y1="-58" x2="0" y2="58" stroke="#e2e8f0" stroke-width="1"/>
-      <circle cx="0" cy="0" r="44" fill="none" stroke="#e2e8f0" stroke-width="1"/>
-      <circle cx="0" cy="0" r="26" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="3 4"/>
-      <circle cx="0" cy="0" r="3" fill="#0f172a"/>
-      <circle cx="31.1" cy="-31.1" r="3.5" fill="#0891b2"/>
+    <!-- Minimalist Celestial Orrery Animation -->
+    <g transform="translate(752, 78)">
+      <!-- Subtle Reference Axes -->
+      <line x1="-64" y1="0" x2="64" y2="0" stroke="#e2e8f0" stroke-width="0.85" stroke-opacity="0.75"/>
+      <line x1="0" y1="-60" x2="0" y2="60" stroke="#e2e8f0" stroke-width="0.85" stroke-opacity="0.75"/>
+
+      <!-- Orbit Rings -->
+      <circle cx="0" cy="0" r="19" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-dasharray="2.5 3.5"/>
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+
+      <!-- Tilted Outer Elliptical Orbit + Gliding Body -->
+      <g transform="rotate(-24)">
+        <use href="#keplerPathLight" fill="none" stroke="#cbd5e1" stroke-width="0.9" stroke-opacity="0.85"/>
+        <circle r="2.1" fill="#64748b">
+          <animateMotion dur="22s" repeatCount="indefinite">
+            <mpath href="#keplerPathLight"/>
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- Central Star with Subtle Breathing Halo -->
+      <circle cx="0" cy="0" r="7.5" fill="none" stroke="#0891b2" stroke-width="0.8" stroke-opacity="0.35">
+        <animate attributeName="r" values="6.5;9.5;6.5" dur="4.5s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-opacity" values="0.45;0.12;0.45" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="4" fill="#0f172a"/>
+
+      <!-- Inner Fast Planet -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="35 0 0" to="395 0 0" dur="10s" repeatCount="indefinite"/>
+        <circle cx="19" cy="0" r="2.2" fill="#475569"/>
+      </g>
+
+      <!-- Cyano Primary Planet + Orbiting Moon -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="-45 0 0" to="315 0 0" dur="16s" repeatCount="indefinite"/>
+        <g transform="translate(35, 0)">
+          <circle cx="0" cy="0" r="7.5" fill="none" stroke="#cbd5e1" stroke-width="0.7" stroke-opacity="0.8"/>
+          <circle cx="0" cy="0" r="3.6" fill="#0891b2"/>
+          <g>
+            <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+            <circle cx="7.5" cy="0" r="1.35" fill="#0f172a"/>
+          </g>
+        </g>
+      </g>
     </g>
 
     <!-- Editorial Typography -->
@@ -45,7 +84,7 @@
     <circle cx="148" cy="83" r="3.5" fill="#0891b2"/>
 
     <text x="36" y="120" class="sans" font-size="14" font-weight="400" fill="#475569">
-      Computer Science  ·  C++  ·  VEX Robotics  ·  Hardware–Software Integration
+      Computer Science  ·  C++  ·  VEX Robotics  ·  AI
     </text>
   </g>
 
